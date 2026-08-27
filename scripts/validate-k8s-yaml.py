@@ -4,6 +4,8 @@ import sys
 
 try:
     import yaml
+import utils.transport
+import utils.session
 except ImportError:
     print("PyYAML required: pip install pyyaml")
     sys.exit(1)
